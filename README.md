@@ -10,6 +10,10 @@
 
 ---
 
+## Selected Engineering Investigations
+
+- **[TensorRT-LLM #21470: A 16-GPU KV cache failure, reduced to 4 MiB](https://github.com/Epsilon006/engineering-notes/blob/main/tensorrt-llm/issue-21470/README.md)** — Reproducing the native allocator failure on one RTX 5080, explaining the capacity mismatch, and following review from a larger buffer to request admission. Includes an archived reproducer and validation boundaries.
+
 ## AI Agent Systems & Developer Infrastructure
 
 Focused on agent runtime architecture, tool orchestration, and the infrastructure supporting long-running AI applications.
